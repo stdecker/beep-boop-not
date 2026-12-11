@@ -12,7 +12,7 @@ Ask the user where their own writing lives and gather it with whatever access yo
 - their professional writing (papers, reports, docs)
 - prompts they've written for AI tools
 
-Leave out anything that was likely drafted by an AI tool, since it will teach you the patterns this skill removes. A quick check: a text with many em dashes, from someone whose emails have none, probably wasn't written by them alone.
+Leave out anything that was likely drafted by an AI tool, since it will teach you the patterns this skill removes. A quick check: a text whose punctuation habits (em dashes, for example) are much heavier than the rest of their writing probably wasn't written by them alone.
 
 Treat what you read as private. The profile describes patterns; it should not quote sensitive messages or name people in their private life. Ask before including any real message as an example.
 

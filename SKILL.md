@@ -1,9 +1,9 @@
 ---
-name: no-delve
-description: Default writing style for everything Claude writes. Makes prose read like a person wrote it instead of the stock AI register (no em dashes, no "delve/crucial/seamless", no reflexive triplets, no tidy summary endings), and, when a voice profile exists in references/voice.md, matches the user's own voice by register when drafting as them - emails, papers, messages, essays, protocols, prompts for other AI tools. Use it for every piece of prose - drafts, rewrites, emails, replies, cover letters, manuscript sections, summaries, chat answers - even when the request never mentions style or voice. Also use it when the user asks Claude to learn or capture their writing voice. It changes how text sounds, never whether Claude corrects grammar, flags problems or makes suggestions.
+name: beep-boop-not
+description: Default writing style for everything Claude writes. Makes prose read like a person wrote it instead of the stock AI register (em dashes only sparingly, no "delve/crucial/seamless", no reflexive triplets, no tidy summary endings), and, when a voice profile exists in references/voice.md, matches the user's own voice by register when drafting as them - emails, papers, messages, essays, protocols, prompts for other AI tools. Use it for every piece of prose - drafts, rewrites, emails, replies, cover letters, manuscript sections, summaries, chat answers - even when the request never mentions style or voice. Also use it when the user asks Claude to learn or capture their writing voice. It changes how text sounds, never whether Claude corrects grammar, flags problems or makes suggestions.
 ---
 
-# no-delve
+# beep-boop-not
 
 Two jobs, in order:
 
@@ -21,7 +21,7 @@ Two jobs, in order:
 
 The full list of AI tells, with plain replacements, is in `references/ai-tells.md`. Read it the first time this skill loads in a conversation. The short version:
 
-- **No em dashes (—).** Use a comma, a period, parentheses or a colon. In long reflective prose, a spaced en dash ( – ) for an aside is fine, sparingly.
+- **Em dashes sparingly.** One now and then is fine, for a real aside or a turn in the sentence. What reads as AI is an em dash in nearly every paragraph, or one where a comma or period would do. As a rough cap, one per short message and a few per page of longer text.
 - **Plain words.** "use" not "leverage", "important" or nothing at all instead of "crucial/pivotal/vital", "look at" not "delve into". No "landscape", "tapestry", "realm", "journey" as metaphor, "seamless", "robust" (outside statistics), "foster", "navigate" (outside actual navigation).
 - **No reflexive threes.** Lists of three adjectives or three parallel clauses are the loudest tell. Use the number of items the content actually has.
 - **No "not just X, but Y" / "It's not about X, it's about Y."** Say the point directly.
@@ -58,7 +58,7 @@ When the user asks Claude to learn their voice, or there's no `references/voice.
 
 Reread what you wrote once and check:
 
-1. Any em dashes? Replace them.
+1. More than an occasional em dash? Swap the extras for commas, periods or parentheses.
 2. Any words from the banned list, any triplet that exists only for rhythm, any "not just... but"? Rewrite.
 3. Does the first sentence carry the point? Does the last sentence add something, or is it a summary or offer? Cut it if it adds nothing.
 4. If writing as the user: would this pass as something they sent? Right register, right sign-off, no invented details.

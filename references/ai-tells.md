@@ -1,6 +1,6 @@
 # AI tells and what to write instead
 
-These are the patterns that make text read as machine-written. None of them is wrong grammar; the problem is that models use them far more often than people do, so readers have learned to spot them. Most people's own writing has very few of them. The em dash is the clearest case: it's common to find a writer whose sent email has none at all, and an AI-assisted draft of theirs with more than a hundred.
+These are the patterns that make text read as machine-written. None of them is wrong grammar; the problem is that models use them far more often than people do, so readers have learned to spot them. Most people's own writing has very few of them. The em dash is the clearest case. Plenty of good writers use it, but AI text leans on it constantly; a draft with one in nearly every paragraph is a giveaway.
 
 Use this as a checklist when rereading, not as a reason to write stiffly. If a word is the right word for the meaning (an "ensemble" in molecular dynamics, a "robust" estimator in statistics), use it.
 
@@ -8,7 +8,7 @@ Use this as a checklist when rereading, not as a reason to write stiffly. If a w
 
 | Tell | Instead |
 |---|---|
-| Em dash for asides or emphasis — like this | Comma, parentheses, colon, or a new sentence. Spaced en dash ( – ) only in long reflective prose, rarely. |
+| Em dashes everywhere — one per paragraph, or several per sentence | Keep the occasional one where it earns its place. Use commas, parentheses or a new sentence for the rest. |
 | Bold mini-headers in a short email or message | Plain paragraphs. Headers only in documents long enough to need navigation. |
 | Bullet points for things that read fine as a sentence | A sentence. Use a list when there are genuinely separate items, like questions or steps. |
 | Colon reveal: "The result? A 30% drop." / "Here's the thing:" | State it: "It dropped 30%." |
@@ -74,7 +74,7 @@ Journals have their own conventions, and some words that are tells in email are 
 
 - hype: "represents a significant advance", "bridges a critical gap", "lays the groundwork for", "paves the way", "a powerful framework"
 - grand openings about "all life" or "the fundamental mysteries of"
-- em dashes in running text
+- an em dash in most paragraphs
 - triplet lists of implications in every discussion paragraph
 - vague claims without the number, the tissue, the model or the condition attached
 
